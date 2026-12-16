@@ -1,0 +1,147 @@
+.form {
+  container-type: inline-size;
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 16px;
+  color: #f3f5f7;
+}
+
+.form > :nth-child(n + 3) {
+  grid-column: 1 / -1;
+}
+
+.field {
+  display: grid;
+  align-content: start;
+  min-width: 0;
+  gap: 7px;
+}
+
+.field label {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  text-transform: uppercase;
+  font:
+    600 16px/1.2 var(--font-display),
+    sans-serif;
+  letter-spacing: 0.06em;
+}
+
+.field label span {
+  color: #b2bec5;
+  font:
+    400 11px/1.4 var(--font-mono),
+    monospace;
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #51606a;
+  border-radius: 0;
+  padding: 11px 13px;
+  background: rgb(5 9 12 / 72%);
+  color: inherit;
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.form textarea {
+  min-height: 122px;
+  resize: vertical;
+}
+
+.form :is(input, textarea)::placeholder {
+  color: #97a6b0;
+  opacity: 1;
+}
+
+.form :is(input, textarea):focus {
+  outline: 1px solid #ff841c;
+  outline-offset: 0;
+  border-color: #ff841c;
+}
+
+.form [aria-invalid="true"] {
+  border-color: #ffab82;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 24px;
+  cursor: pointer;
+  border: 0;
+  border-radius: 0;
+  background: #ff841c;
+  color: #0b1013;
+  font:
+    700 17px/1.15 var(--font-display),
+    sans-serif;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.submit:hover:enabled {
+  background: #ffa653;
+}
+
+.submit:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
+.submit:disabled {
+  cursor: wait;
+  background: #aebbc3;
+}
+
+.help,
+.error {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #c0cbd2;
+}
+
+.error {
+  color: #ffb693;
+}
+
+@container (max-width: 440px) {
+  .field {
+    grid-column: 1 / -1;
+  }
+  .footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .spin {
+    animation: spin 1s linear infinite;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

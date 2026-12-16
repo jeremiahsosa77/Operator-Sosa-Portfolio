@@ -1,0 +1,115 @@
+@import "tailwindcss";
+@import "@fontsource/barlow-condensed/latin-600.css";
+@import "@fontsource/barlow-condensed/latin-700.css";
+@import "@fontsource/ibm-plex-mono/latin-500.css";
+@import "@fontsource-variable/inter/wght.css";
+@import "../styles/console.css";
+@import "../styles/home.css";
+@import "../styles/pages.css";
+@import "../styles/loadout.css";
+:root {
+  --dark: #080d10;
+  --steel: #1b2329;
+  --muted: #a9b5bd;
+  --line: #a5c2d037;
+  --orange: #ff851b;
+  --cyan: #81e0ed;
+  --text: #f3f5f7;
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+  --edge: clamp(22px, 4.4vw, 100px);
+  --bar: clamp(64px, 8.2svh, 90px);
+  --bottom: clamp(56px, 7.4svh, 80px);
+  --ease: cubic-bezier(0.22, 0.75, 0.26, 1);
+  --panel: linear-gradient(112deg, #18232be6, #0b1217ed);
+  --cut: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - 10px),
+    calc(100% - 10px) 100%,
+    0 100%
+  );
+  color-scheme: dark;
+}
+html,
+body {
+  margin: 0;
+  background: var(--dark);
+  color: var(--text);
+  font:
+    400 16px/1.6 "Inter Variable",
+    Arial,
+    sans-serif;
+}
+body {
+  min-width: 300px;
+}
+button,
+a {
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background-color 0.18s,
+    border-color 0.18s,
+    color 0.18s;
+}
+button:disabled {
+  cursor: default;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+h1,
+h2,
+h3,
+.display {
+  font: 600 1.5rem/1.05 var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+p {
+  color: #c7d0d6;
+  line-height: 1.65;
+}
+.accent {
+  color: var(--orange);
+}
+::selection {
+  background: #ff9223;
+  color: #000;
+}
+svg {
+  flex-shrink: 0;
+}
+@media (max-width: 760px) {
+  :root {
+    --edge: 20px;
+    --bar: 60px;
+    --bottom: auto;
+  }
+}
+[data-lite="true"] *,
+[data-lite="true"] *:before,
+[data-lite="true"] *:after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .boot,
+  .dust {
+    display: none !important;
+  }
+}

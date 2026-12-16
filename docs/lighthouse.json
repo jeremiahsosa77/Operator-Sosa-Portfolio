@@ -1,0 +1,68 @@
+[
+  {
+    "mode": "lite",
+    "run": 1,
+    "version": "13.8.0",
+    "measured": "2026-12-16T07:12:03.956Z",
+    "performance": 98,
+    "accessibility": 100,
+    "LCPms": 2239,
+    "CLS": 0.0577,
+    "TBTms": 27
+  },
+  {
+    "mode": "lite",
+    "run": 2,
+    "version": "13.8.0",
+    "measured": "2026-12-16T07:12:39.178Z",
+    "performance": 100,
+    "accessibility": 100,
+    "LCPms": 1503,
+    "CLS": 0.0004,
+    "TBTms": 15
+  },
+  {
+    "mode": "lite",
+    "run": 3,
+    "version": "13.8.0",
+    "measured": "2026-12-16T07:12:53.334Z",
+    "performance": 100,
+    "accessibility": 100,
+    "LCPms": 1503,
+    "CLS": 0,
+    "TBTms": 14
+  },
+  {
+    "mode": "full",
+    "run": 1,
+    "version": "13.8.0",
+    "measured": "2026-12-16T07:12:12.992Z",
+    "performance": 99,
+    "accessibility": 100,
+    "LCPms": 1578,
+    "CLS": 0,
+    "TBTms": 74
+  },
+  {
+    "mode": "full",
+    "run": 2,
+    "version": "13.8.0",
+    "measured": "2026-12-16T07:12:45.923Z",
+    "performance": 100,
+    "accessibility": 100,
+    "LCPms": 1579,
+    "CLS": 0,
+    "TBTms": 18
+  },
+  {
+    "mode": "full",
+    "run": 3,
+    "version": "13.8.0",
+    "measured": "2026-12-16T07:13:00.064Z",
+    "performance": 100,
+    "accessibility": 100,
+    "LCPms": 1578,
+    "CLS": 0,
+    "TBTms": 20
+  }
+]
