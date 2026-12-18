@@ -2,7 +2,7 @@
 
 **December 16, 2026 · Local production build · Windows, Node 24.24.0 and Chrome 159**
 
-The portfolio runs in the new Operator-Sosa-Portfolio folder. The original Git history is preserved locally on `legacy/portfolio`. The new application is in the working copy on `feature/operator-interface`. No changes were pushed, merged, deployed or made to DNS.
+The portfolio runs in the new Operator-Sosa-Portfolio folder. The original Git history is preserved locally on `legacy/portfolio`. The new application is in the working copy on `feature/operator-interface`. The implementation was pushed to a separate GitHub repository. No public deployment or DNS change was made.
 
 ## What works
 
@@ -48,7 +48,7 @@ These are medians of three runs per mode against the local production homepage u
 
 ## Priorities before a public launch
 
-1. **Contact and professional review.** Confirm the desired professional address, public domain, résumé wording and project access labels. No GPA, graduation date, invented credentials, fabricated impact metrics or availability claims were added. Add verified certifications only if applicable. The new portfolio itself has no external repository link yet.
+1. **Contact and professional review.** Confirm the desired professional address, public domain, résumé wording and project access labels. No GPA, graduation date, invented credentials, fabricated impact metrics or availability claims were added. Add verified certifications only if applicable. The portfolio case study links to the main menu. Its source is available on [GitHub](https://github.com/jeremiahsosa77/Operator-Sosa-Portfolio).
 2. **Delivery and operations.** Configure the five contact settings on the intended host. Test real mail only with permission. For multiple server instances, enforce rate limits at the edge or in a shared store. Enable analytics and error reporting only if wanted. Check canonical and social URLs on the intended origin.
 3. **Device verification.** Check Safari, Firefox, hardware keyboards, screen readers and physical phones. Exercise active Turnstile on an authorized preview. Collect field measurements after launch.
 4. **Optional scene upgrade.** Build or license a rigged original character and author the Spline controls. No production 3D model or real scene was supplied. A working external scene still needs visual verification. Replace the MoveWise concept illustration and access screens with approved product screenshots as they become available.

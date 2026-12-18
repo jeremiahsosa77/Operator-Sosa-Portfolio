@@ -4,7 +4,7 @@
 
 Next.js App Router statically generates the main portfolio routes and the individual case studies. Only the contact API needs request-time server logic. The root layout loads local font packages, metadata defaults, the persistent interface and opt-in analytics. Each page supplies its own title, description and canonical URL. Person and CreativeWork data come from the same typed files as the visible pages.
 
-The original React Router menu, player identity and Quest Log informed the new navigation, dossier and objectives. The legacy branch retains the older implementation, including roughly 50 MB of video. Those videos are absent from the new application bundle. The new source lives in the isolated working directory with no configured push destination.
+The original React Router menu, player identity and Quest Log informed the new navigation, dossier and objectives. The legacy branch retains the older implementation, including roughly 50 MB of video. Those videos are absent from the new application bundle. The new working directory uses a separate GitHub repository at [Operator-Sosa-Portfolio](https://github.com/jeremiahsosa77/Operator-Sosa-Portfolio).
 
 | Route | Main responsibility |
 | --- | --- |
